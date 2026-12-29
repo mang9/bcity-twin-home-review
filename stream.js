@@ -1,5 +1,5 @@
 import * as T from './vendor/three.module.min.js'
-import {within,streamLinks} from './flight.js?v=245'
+import {within,streamLinks} from './flight.js?v=246'
 
 // Water uses the same horizontal rings as navigation, at their surveyed/model
 // levels. The reflected camera is shared by all polygons at the selected level.
